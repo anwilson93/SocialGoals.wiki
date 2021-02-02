@@ -20,7 +20,7 @@
 * If not logged in, redirected to `/signup`
 
 
-## `/entries` Goals and Diary Entries
+## `/entries` Diary Entries
 ***
 
 * If logged in, user will be able to see and edit their diary entries
