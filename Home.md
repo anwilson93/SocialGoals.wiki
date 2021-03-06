@@ -9,3 +9,5 @@ Welcome to the Social Goals wiki!
 # [Backend Routes](https://github.com/anwilson93/SocialGoals/wiki/Backend-Routes)
 
 # [Frontend Routes](https://github.com/anwilson93/SocialGoals/wiki/Frontend-Routes)
+
+# [React Components](https://github.com/anwilson93/SocialGoals/wiki/React-Components)
