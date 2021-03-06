@@ -1,8 +1,11 @@
+<img width="1294" alt="Screen Shot 2021-02-02 at 2 59 41 PM" src="https://user-images.githubusercontent.com/64875866/106674395-caede000-6578-11eb-900f-645e0907b4cc.png">
+
+
 ## 1. Users
 | Column | Type | Details |
 |--------|------|---------|
 |id      |serial|PK       |
-|username|string(50)|not null, unique|
+|username|string(30)|not null, unique|
 |email|string(255)|not null, unique|
 |password|string|not null|
 |hashedPassword|binary|not null|
@@ -18,9 +21,9 @@
 | Column | Type | Details |
 |--------|------|---------|
 |id      |serial|PK       |
-|userId| integer|FK `Users`|
+|userId| integer|FK `Users`, not null|
 |name|string(50)| not null|
-|goalType|string| not null|
+|goalType|string(30)| not null|
 |goalTimes|int| nullable|
 |goalPer|string| nullable|
 |startDate|date|not null|
@@ -41,7 +44,7 @@
 |id      |serial|PK       |
 |goalId|integer|FK `Goals`, not null|
 |entry|text|not null|
-|emotion|string|not null|
+|emotion|string(25)|nullable|
 |public|boolean|not null, default true|
 |createdAt|date_time|not null|
 |updatedAt|date_time|not null|
